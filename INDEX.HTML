@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>문의하기</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <form id="contactForm">
+    <h2>문의하기</h2>
+    <input type="text" name="name" placeholder="이름" required />
+    <input type="email" name="email" placeholder="이메일" required />
+    <textarea name="message" placeholder="메시지" rows="4" required></textarea>
+    <button type="submit">보내기</button>
+    <p class="message" id="thankYouMessage">감사합니다! 메시지가 전송되었습니다.</p>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
